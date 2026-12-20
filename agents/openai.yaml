@@ -1,0 +1,4 @@
+interface:
+  display_name: "FL Transcribe"
+  short_description: "Transcribe music to MIDI and audition FL Studio projects"
+  default_prompt: "Use $fl-transcribe to transcribe this recording into editable MIDI parts. Match the phrasing, verify the result, and use my local FL Studio instruments if available."
